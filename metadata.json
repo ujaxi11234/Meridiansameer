@@ -1,0 +1,6 @@
+{
+  "name": "Meridian CRM",
+  "description": "A modern customer relationship and revenue workspace with interactive pipeline management, lead scoring, analytics, and team tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
